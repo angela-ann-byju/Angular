@@ -1,0 +1,58 @@
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+.logo-fixed {
+    height: 65px;
+    width: auto;
+    object-fit: contain;
+}
+.nest-text .nest-main {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0d2f8f;
+    line-height: 1.1;
+}
+
+.nest-text .nest-sub {
+    font-size: 17px;
+    font-weight: 600;
+    color: #333;
+    line-height: 1.1;
+}
+.brand-center-text {
+    text-align: center;
+    padding: 5px 20px;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+}
+
+.eng-sub {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #000;
+}
+.navbar-nav .nav-link {
+    font-size: 15px;
+    margin: 0 10px;
+    color: #1c2f4a;
+}
+
+.navbar-nav .nav-link:hover {
+    opacity: 0.6;
+}
+.contact-btn {
+    background-color: #0d2f8f;
+    border-radius: 30px;
+}
+
+.contact-btn:hover {
+    background-color: #093077;
+}

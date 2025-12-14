@@ -1,0 +1,56 @@
+.nav-tabs {
+    border-bottom: 2px solid #dfe6f0;
+}
+.nav-tabs .nav-link {
+    font-weight: 600;
+    color: #333;
+    border: none;
+    padding: 12px 20px;
+}
+.nav-tabs .nav-link:hover {
+    color: #0078ff;
+    background: #f2f8ff;
+    border: none;
+}
+.nav-tabs .nav-link.active {
+    color: #0078ff !important;
+    border-bottom: 3px solid #0078ff !important;
+    font-weight: 700;
+    background: transparent !important;
+}
+.tab-content {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #e2e6eb;
+    margin-top: 20px;
+}
+
+.tab-content p {
+    color: #444;
+    font-size: 16px;
+}
+
+.tab-content ul {
+    padding-left: 20px;
+}
+
+.tab-content li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.tab-content li strong {
+    color: #0d1a45;
+}
+@media (max-width: 576px) {
+    .nav-tabs .nav-link {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .tab-content {
+        padding: 18px;
+    }
+}

@@ -1,0 +1,72 @@
+#myCarousel {
+    margin-top: 120px; 
+}
+
+#myCarousel .carousel-item img {
+    height: 480px;
+    object-fit: cover;
+}
+.carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    border: 2px solid #0d1a45;
+    border-radius: 50%;
+}
+
+.carousel-indicators .active {
+    background-color: #0d1a45;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(100%);
+}
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease-in-out;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+.card-img-top {
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.card-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0d1a45;
+}
+
+.card-text {
+    font-size: 14px;
+    color: #444;
+}
+
+.card .btn-primary {
+    background-color: #0d1a45;
+    border: none;
+    border-radius: 6px;
+}
+
+.card .btn-primary:hover {
+    background-color: #093077;
+}
+@media (max-width: 768px) {
+
+    #myCarousel .carousel-item img {
+        height: 300px;
+    }
+
+    .card-img-top {
+        height: 140px;
+    }
+}
